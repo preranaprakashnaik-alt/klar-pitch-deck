@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <title>Klar — Site visits, installation-ready</title>
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+  <main class="deck" aria-label="Klar pitch deck">
+    <header class="topbar">
+      <a class="brand" href="#slide-1" aria-label="Klar, slide 1">
+        <svg viewBox="0 0 36 36" aria-hidden="true">
+          <path d="M12 6H8.5A1.5 1.5 0 0 0 7 7.5v24A1.5 1.5 0 0 0 8.5 33h19a1.5 1.5 0 0 0 1.5-1.5v-24A1.5 1.5 0 0 0 27.5 6H24M13 3.5h10V9H13zM20 16h5M20 25h5"/>
+          <path class="check" d="m11 15.5 2.5 2.5 4-4.5M11 24.5l2.5 2.5 4-4.5"/>
+        </svg>
+        <span>Klar</span>
+      </a>
+      <div class="journey" aria-label="Story journey">
+        <span class="journey-line"><i id="journey-progress"></i><b id="journey-pulse"></b></span>
+        <span class="journey-label" id="journey-label">The visit</span>
+      </div>
+      <div class="top-meta">CSEE × OpenAI Hackathon <span>·</span> Munich 2026</div>
+    </header>
+
+    <div class="slides" id="slides">
+      <section class="slide active cover" id="slide-1" aria-label="Slide 1: Klar">
+        <div class="cover-copy">
+          <h1>Klar.<br><em>Talk. Snap. Done.</em></h1>
+          <p class="lede">Photos and conversation in → an evidence-backed installer checklist out.</p>
+        </div>
+        <aside class="cover-access" aria-label="Open the Klar website or app">
+          <p class="access-kicker">SCAN TO EXPLORE</p>
+          <div class="qr-links">
+            <a class="qr-card" href="http://192.168.180.31:8000/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/website-qr.svg" alt="QR code linking to the Klar website">
+              <span class="qr-kind">WEBSITE</span>
+              <strong>Discover Klar</strong>
+            </a>
+            <a class="qr-card" href="http://192.168.180.31:8000/app" target="_blank" rel="noopener noreferrer">
+              <img src="assets/app-qr.svg" alt="QR code linking to the Klar app">
+              <span class="qr-kind">APP</span>
+              <strong>Open the app</strong>
+            </a>
+          </div>
+          <p class="qr-note">Phone and laptop must be on the same Wi-Fi.</p>
+        </aside>
+      </section>
+
+      <section class="slide" id="slide-2" aria-label="Slide 2: Capture">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">01</span> CAPTURE THE VISIT</p>
+          <h2>One conversation.<br><em>All the evidence.</em></h2>
+          <p class="lede">Consultants talk naturally, take photos, and keep moving. Klar gathers the visit in the moment—not from memory at the end of the day.</p>
+          <ul class="clean-list">
+            <li><span class="list-icon audio">≋</span><span><b>Voice or typed notes</b><small>Capture answers in the homeowner’s own words.</small></span></li>
+            <li><span class="list-icon">⌗</span><span><b>Photos as you walk</b><small>Roof, meter cabinet, fuse board—sorted into useful evidence.</small></span></li>
+            <li><span class="list-icon phone-icon">▯</span><span><b>Built for the phone</b><small>See what’s still missing before you leave.</small></span></li>
+          </ul>
+        </div>
+        <div class="visual capture-visual">
+          <div class="scene-label">THE VISIT, AS IT HAPPENS</div>
+          <div class="visit-route">
+            <div class="route-node node-one"><span class="node-symbol">⌂</span><b>Homeowner</b><small>Answers in conversation</small></div>
+            <span class="route-dash"></span>
+            <div class="route-node node-two"><span class="node-symbol">▧</span><b>Consultant</b><small>Photos + voice notes</small></div>
+            <span class="route-dash"></span>
+            <div class="route-node node-three"><span class="node-symbol">✓</span><b>Klar app</b><small>Visit saved as it unfolds</small></div>
+          </div>
+          <div class="phone-mock">
+            <div class="phone-top"><span></span><b>Site visit</b><i>•••</i></div>
+            <div class="phone-address">Müller residence <small>Munich · Today, 10:42</small></div>
+            <div class="record-row"><span class="record-dot"></span><span><b>Recording note</b><small>“The inverter can go beside…”</small></span><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="photo-row"><div class="photo-thumb roof-thumb"><span>ROOF</span></div><div><b>Roof overview</b><small>Photo added · just now</small></div><span class="added">✓</span></div>
+            <div class="photo-row"><div class="photo-thumb meter-thumb"><span>FUSE</span></div><div><b>Fuse board</b><small>Photo added · just now</small></div><span class="added">✓</span></div>
+            <div class="phone-action">＋ Add a note or photo</div>
+          </div>
+          <div class="floating-note"><span class="note-wave">≋</span><span><b>Voice captured</b><small>“The main fuse is…”</small></span></div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-3" aria-label="Slide 3: Understand">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">02</span> UNDERSTAND + VERIFY</p>
+          <h2>Every answer<br><em>comes with proof.</em></h2>
+          <p class="lede">Klar reads the conversation and photos together, then connects each checklist answer to its source.</p>
+          <div class="proof-key">
+            <span><i class="key-dot green"></i>Supported</span>
+            <span><i class="key-dot amber"></i>Needs a check</span>
+            <span><i class="key-dot red"></i>Sources disagree</span>
+          </div>
+          <p class="small-note">Quotes stay traceable. Photos stay attached. Signatures stay with people.</p>
+        </div>
+        <div class="visual evidence-visual">
+          <div class="scene-label">SOURCES → CHECKLIST</div>
+          <div class="evidence-flow">
+            <div class="source-stack">
+              <div class="source-card speech-card"><span class="source-icon">≋</span><div><b>Conversation</b><small>“Fuse is 35 amps.”</small><span class="source-meta">Transcript · 00:14:08</span></div></div>
+              <div class="source-card picture-card"><span class="photo-mini">35A</span><div><b>Fuse-board photo</b><small>Label is visible</small><span class="source-meta">IMG_042 · clear</span></div></div>
+              <div class="source-merge"><span>Evidence checked</span><i></i></div>
+            </div>
+            <div class="checklist-card">
+              <div class="check-head"><span>VISIT CHECKLIST</span><span class="proof-badge">EVIDENCE LINKED</span></div>
+              <div class="check-answer"><span class="answer-icon yes">✓</span><div><small>Main fuse</small><b>35 A</b><span>2 sources agree</span></div><i class="chevron">↗</i></div>
+              <div class="check-answer"><span class="answer-icon warn">!</span><div><small>Meter cabinet</small><b>Needs a closer photo</b><span>Image partly obscured</span></div><i class="chevron">↗</i></div>
+              <div class="check-answer conflict"><span class="answer-icon no">↔</span><div><small>Roof material</small><b>Sources conflict</b><span>Spoken answer ≠ image</span></div><i class="chevron">↗</i></div>
+              <div class="check-foot"><span>Human review stays in the loop</span><span>● ● ○</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-4" aria-label="Slide 4: Handoff">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">03</span> CLOSE THE LOOP</p>
+          <h2>Fix the open items<br><em>before handoff.</em></h2>
+          <p class="lede">Klar shows the consultant exactly what’s missing, what to retake, and what needs a person’s judgement—while there’s still time to act.</p>
+          <ul class="clean-list compact-list">
+            <li><span class="list-icon amber-icon">↻</span><span><b>Retake what’s unclear</b><small>Blurry, dark, or glary photos are called out.</small></span></li>
+            <li><span class="list-icon red-icon">!</span><span><b>Resolve conflicts on site</b><small>Ask one more question; capture the correction.</small></span></li>
+            <li><span class="list-icon">↗</span><span><b>Hand over a structured checklist</b><small>Export for the installer, with evidence attached.</small></span></li>
+          </ul>
+        </div>
+        <div class="visual handoff-visual">
+          <div class="scene-label">READY BEFORE YOU DRIVE AWAY</div>
+          <div class="handoff-wrap">
+            <div class="progress-ring" id="checklist-progress" role="img" aria-label="0 of 20 checklist items ready">
+              <svg class="ring-meter" viewBox="0 0 100 100" aria-hidden="true">
+                <circle class="ring-track" cx="50" cy="50" r="44"></circle>
+                <circle class="ring-value" cx="50" cy="50" r="44"></circle>
+              </svg>
+              <div class="ring-inner"><b><span id="ready-count">0</span>/20</b><small>items ready</small></div>
+            </div>
+            <div class="handoff-card">
+              <div class="handoff-title"><span>Final checks</span><span class="live-tag">LIVE</span></div>
+              <div class="handoff-item done"><span>✓</span><div><b>Roof overview</b><small>Photo saved · evidence linked</small></div><i>Ready</i></div>
+              <div class="handoff-item done"><span>✓</span><div><b>Main fuse</b><small>35 A · transcript + photo</small></div><i>Ready</i></div>
+              <div class="handoff-item todo"><span>↻</span><div><b>Meter cabinet</b><small>Retake closer, reduce glare</small></div><i>Retake</i></div>
+              <div class="handoff-item review"><span>!</span><div><b>Roof material</b><small>Spoken answer conflicts with image</small></div><i>Ask</i></div>
+              <div class="export-row"><span><b>Installer handoff</b><small>Checklist · evidence · open questions</small></span><button type="button" class="export-button" tabindex="-1">Export <span>↗</span></button></div>
+            </div>
+          </div>
+          <div class="handoff-foot"><span class="foot-check">✓</span> Clear what’s done. Clear what needs a human.</div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-5" aria-label="Slide 5: Resolve issues">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">04</span> RESOLVE THE RIGHT ISSUES</p>
+          <h2>Catch costly surprises<br><em>while you’re still there.</em></h2>
+          <p class="lede">Instead of reviewing a pile of notes later, the team sees specific, evidence-backed exceptions and can address the right one on site.</p>
+          <div class="issue-list">
+            <div><span class="issue-mark red">!</span><span><b>Safety / planning flag</b><small>Potential roof-material concern → ask for human assessment.</small></span></div>
+            <div><span class="issue-mark amber">↻</span><span><b>Retake request</b><small>Glare hides the meter label → capture a clearer image now.</small></span></div>
+            <div><span class="issue-mark blue">↔</span><span><b>Contradiction</b><small>Photo and spoken answer differ → confirm before handoff.</small></span></div>
+          </div>
+        </div>
+        <div class="visual triage-visual">
+          <div class="scene-label">A HUMAN-IN-THE-LOOP REVIEW QUEUE</div>
+          <div class="triage-board">
+            <div class="board-head"><span>VISIT EXCEPTIONS</span><span class="open-count">3 TO REVIEW</span></div>
+            <article class="triage-item high">
+              <span class="triage-icon">!</span><div class="triage-main"><small>HIGH · PLANNER FLAG</small><b>Roof material needs assessment</b><p>Photo shows a possible concern. No automatic conclusion made.</p><div class="evidence-chip">▧ Roof photo <i>↗</i></div></div>
+              <span class="review-pill">Review</span>
+            </article>
+            <article class="triage-item medium">
+              <span class="triage-icon">↻</span><div class="triage-main"><small>PHOTO QUALITY · RETAKE</small><b>Meter label obscured by glare</b><p>Move closer and retake before leaving the property.</p><div class="evidence-chip">▧ Meter photo <i>↗</i></div></div>
+              <span class="review-pill">Retake</span>
+            </article>
+            <article class="triage-item conflict-row">
+              <span class="triage-icon">↔</span><div class="triage-main"><small>CONFLICT · NEEDS CONFIRMATION</small><b>Roof description differs by source</b><p>Conversation says “tile”; image suggests another material.</p><div class="evidence-chip">≋ Transcript <i>+</i> ▧ Photo</div></div>
+              <span class="review-pill">Ask owner</span>
+            </article>
+            <div class="queue-footer"><span><i class="queue-dot"></i> Nothing silently auto-approved</span><span>Consultant decides <b>✓</b></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="slide-6" aria-label="Slide 6: Efficiency and business impact">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">05</span> GIVE TIME BACK TO THE TEAM</p>
+          <h2>Less chasing.<br><em>More installs in motion.</em></h2>
+          <p class="lede">By making visit notes actionable and exceptions visible, Klar can reduce follow-up admin and help teams protect valuable on-site time.</p>
+          <p class="small-note">Business upside is a potential outcome—not a guaranteed ROI. Field results will validate it.</p>
+        </div>
+        <div class="visual impact-visual">
+          <div class="impact-stack">
+            <div class="impact-row"><span class="impact-number">01</span><span><b>Less after-visit admin</b><small>Evidence is captured and organised as the visit happens.</small></span></div>
+            <div class="impact-row"><span class="impact-number">02</span><span><b>Fewer avoidable return trips</b><small>Missing details are easier to spot before handoff.</small></span></div>
+            <div class="impact-row"><span class="impact-number">03</span><span><b>More capacity for revenue work</b><small>Time saved can go back to customers and the next survey.</small></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide team-slide" id="slide-7" aria-label="Slide 7: Meet the team">
+        <div class="team-heading">
+          <p class="eyebrow"><span class="step-no">06</span> BUILT FOR THE PEOPLE ON SITE</p>
+          <h2>Meet the team<br>building <em>Klar.</em></h2>
+          <p class="lede">A better handoff starts with understanding the people doing the work.</p>
+        </div>
+        <div class="team-grid">
+          <article class="team-card">
+            <div class="team-photo"><img src="assets/hari-cutout.png" alt="Hari"><span class="photo-index">01</span></div>
+            <div class="team-info"><span>THE TEAM</span><h3>Hari</h3><span class="team-line"></span></div>
+          </article>
+          <article class="team-card">
+            <div class="team-photo"><img src="assets/vedang-cutout.png" alt="Vedang"><span class="photo-index">02</span></div>
+            <div class="team-info"><span>THE TEAM</span><h3>Vedang</h3><span class="team-line"></span></div>
+          </article>
+          <article class="team-card">
+            <div class="team-photo"><img src="assets/prerana-cutout.png" alt="Prerana"><span class="photo-index">03</span></div>
+            <div class="team-info"><span>THE TEAM</span><h3>Prerana</h3><span class="team-line"></span></div>
+          </article>
+        </div>
+        <div class="team-closer"><span class="closer-rule"></span><p><b>Klar</b> — nothing left unchecked when you leave.</p><span class="hackathon-mark">CSEE × OpenAI · Munich 2026</span></div>
+      </section>
+    </div>
+
+    <footer class="controls">
+      <div class="slide-count"><span id="current-slide">01</span><i>/</i><span>07</span></div>
+      <div class="control-progress"><i id="slide-progress"></i></div>
+      <div class="control-buttons">
+        <button id="prev" type="button" aria-label="Previous slide" title="Previous slide (←)">←</button>
+        <button id="next" type="button" aria-label="Next slide" title="Next slide (→)">→</button>
+      </div>
+      <span class="keyboard-hint">Use ← → keys</span>
+    </footer>
+  </main>
+  <script src="deck.js"></script>
+</body>
+</html>
