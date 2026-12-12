@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
   <title>Klar — Site visits, installation-ready</title>
-  <link rel="stylesheet" href="deck.css?v=5">
+  <link rel="stylesheet" href="deck.css?v=6">
 </head>
 <body>
   <main class="deck" aria-label="Klar pitch deck">
@@ -81,7 +81,16 @@
           <h2>Capture the visit.<br><em>As it happens.</em></h2>
         </div>
         <div class="visual workflow-visual capture-visual">
-          <div class="gallery-annotation"><span class="callout-arrow" aria-hidden="true">↘</span><b>Add photos from gallery</b></div>
+          <div class="gallery-annotation"><b>Add photos from gallery</b></div>
+          <svg class="gallery-arrow" viewBox="0 0 1000 570" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <marker id="gallery-arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+                <path d="M0 0 8 4 0 8z" fill="#378364"/>
+              </marker>
+            </defs>
+            <path class="gallery-arrow-line gallery-arrow-desktop" d="M312 312 C325 310 331 281 345 272" marker-end="url(#gallery-arrowhead)"/>
+            <path class="gallery-arrow-line gallery-arrow-mobile" d="M284 312 C294 312 304 322 316 328" marker-end="url(#gallery-arrowhead)"/>
+          </svg>
           <figure class="workflow-frame capture-frame">
             <img src="assets/workflow-capture.jpeg" alt="Klar visit screen with an Add photos button and a microphone control">
           </figure>
