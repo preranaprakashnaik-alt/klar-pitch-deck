@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
   <title>Klar — Site visits, installation-ready</title>
-  <link rel="stylesheet" href="deck.css?v=8">
+  <link rel="stylesheet" href="deck.css?v=11">
 </head>
 <body>
   <main class="deck" aria-label="Klar pitch deck">
@@ -107,12 +107,12 @@
                 <path d="M0 0 8 4 0 8z" fill="#378364"/>
               </marker>
             </defs>
-            <path class="capture-arrow-line capture-arrow-desktop" d="M102 562 C220 565 335 580 447 584" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-desktop" d="M690 510 C640 526 562 560 500 584" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-desktop" d="M750 596 C690 592 620 588 553 584" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-mobile" d="M250 628 C320 610 380 560 437 528" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-mobile" d="M500 675 C500 625 500 575 500 528" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-mobile" d="M750 628 C680 610 620 560 563 528" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-desktop" d="M102 562 C220 565 320 580 425 584" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-desktop" d="M690 510 C640 526 575 560 520 584" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-desktop" d="M750 596 C690 592 630 588 575 584" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-mobile" d="M250 628 C305 610 360 560 400 528" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-mobile" d="M500 675 C500 625 520 575 535 528" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-mobile" d="M750 628 C690 610 640 560 600 528" marker-end="url(#capture-arrowhead)"/>
           </svg>
         </div>
       </section>
@@ -180,23 +180,18 @@
             <div><span class="issue-mark red">!</span><span><b>Field evidence still needed</b><small>No real installer visit has been evaluated yet.</small></span></div>
           </div>
         </div>
-        <div class="visual triage-visual">
-          <div class="scene-label">SCENARIO EVALUATION · FAILURES INCLUDED</div>
-          <div class="triage-board">
-            <div class="board-head"><span>10 VISIT SCENARIOS · ONE RUN</span><span class="open-count">291 / 294</span></div>
-            <article class="triage-item high">
-              <span class="triage-icon">!</span><div class="triage-main"><small>KNOWN MISS · CONFLICT SCENARIO</small><b>10 / 11 checks passed</b><p>Photo showed a tank; the homeowner said there was none. The pipeline took the photo’s side instead of flagging disagreement.</p></div>
-              <span class="review-pill">Escalate</span>
-            </article>
-            <article class="triage-item medium">
-              <span class="triage-icon">↻</span><div class="triage-main"><small>OTHER MISSES · AYDIN + NOVAK</small><b>Wrong photo slot; imprecise value</b><p>Aydin: the carport photo was mis-slotted despite a risk flag. Novak: “~0.6 kWp” instead of the expected 600 W.</p></div>
-              <span class="review-pill">Improve</span>
-            </article>
-            <article class="triage-item conflict-row">
-              <span class="triage-icon">↔</span><div class="triage-main"><small>SYNTHETIC EVALUATION · KNOWN LIMIT</small><b>Old meter cabinet: flag ≠ exact answer</b><p>Risk flagged in 10 / 10; the exact checklist field matched the key in only about 5 / 10.</p></div>
-              <span class="review-pill">Measure</span>
-            </article>
-            <div class="queue-footer"><span><i class="queue-dot"></i> No real field visits tested</span><span>One run · 12 Dec 2026</span></div>
+        <div class="visual test-app-visual">
+          <div class="scene-label">KLAR APP · VISITS TO HANDOVER</div>
+          <div class="test-app-screens">
+            <figure class="test-app-shot">
+              <img src="assets/test-visits.jpeg" alt="Klar Your visits screen listing example visits and offering a new visit">
+              <figcaption><span>01</span> Your visits</figcaption>
+            </figure>
+            <span class="test-app-transition" aria-hidden="true">→</span>
+            <figure class="test-app-shot">
+              <img src="assets/test-handover.jpeg" alt="Klar handover screen showing visit risks, open decisions, and evidence">
+              <figcaption><span>02</span> Handover review</figcaption>
+            </figure>
           </div>
         </div>
       </section>
