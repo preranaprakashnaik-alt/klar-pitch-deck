@@ -221,16 +221,6 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .handoff-foot { position: absolute; bottom: 5%; left: 18%; color: #95b0c9; font: 8px var(--mono); letter-spacing: .02em; }
 .foot-check { color: var(--green); margin-right: 6px; }
 
-/* Issue triage */
-.issue-list { display: grid; gap: 14px; margin-top: 31px; }
-.issue-list > div { display: flex; align-items: flex-start; gap: 11px; }
-.issue-mark { width: 22px; height: 22px; flex: 0 0 22px; display: grid; place-items: center; border-radius: 50%; font-size: 10px; font-weight: 800; }
-.issue-mark.red { color: var(--red); background: #482c3c; }
-.issue-mark.amber { color: var(--amber); background: #4a3c28; }
-.issue-mark.blue { color: #a8d7f5; background: #163d59; }
-.issue-list b, .issue-list small { display: block; }
-.issue-list b { color: #e7f4ff; font-size: 11px; }
-.issue-list small { color: #87a5bf; font-size: 9px; margin-top: 3px; }
 #slide-5 .slide-copy h2 { font-size: clamp(32px, 3.6vw, 48px); }
 .test-app-visual { display: grid; place-items: center; }
 .test-app-screens { display: flex; align-items: center; justify-content: center; gap: clamp(4px, 1.2vw, 14px); width: 100%; min-width: 0; }
@@ -472,12 +462,6 @@ h1 em, h2 em { color: #378364; }
 .export-button { color: #fffefa; background: #378364; }
 .handoff-foot { color: #687b71; }
 .foot-check { color: #378364; }
-
-.issue-list b { color: #293e36; }
-.issue-list small { color: #687b71; }
-.issue-mark.red { color: #a4474e; background: #f6e8e7; }
-.issue-mark.amber { color: #9a641d; background: #f7eedc; }
-.issue-mark.blue { color: #547b83; background: #e8f0ef; }
 
 .impact-number { color: #378364; border-color: #c5d8ca; background: #f5f8f2; }
 
