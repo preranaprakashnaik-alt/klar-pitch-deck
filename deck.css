@@ -139,6 +139,14 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .key-dot.green { background: var(--green); }.key-dot.amber { background: var(--amber); }.key-dot.red { background: var(--red); }
 .evidence-flow { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; padding-top: 28px; }
 .source-stack { width: 36%; display: flex; flex-direction: column; gap: 11px; align-items: center; }
+.pipeline-flow .pipeline-stack { width: 36%; flex: 0 1 36%; align-items: stretch; gap: 7px; }
+.pipeline-flow .pipeline-stage { padding: 9px 8px; gap: 8px; animation: none; }
+.pipeline-flow .pipeline-index { width: 26px; height: 26px; flex: 0 0 26px; border: 1px solid #cbd9ce; border-radius: 50%; background: #e5f0e5; color: #378364; font: 8px var(--mono); }
+.pipeline-flow .pipeline-stage b { font-size: 8px; }
+.pipeline-flow .pipeline-stage small { font-size: 7px; line-height: 1.35; }
+.pipeline-flow .pipeline-merge { flex: 0 0 42px; font-size: 6px; text-align: center; }
+.pipeline-flow .pipeline-output { width: 52%; flex: 0 1 52%; padding: 13px; }
+.pipeline-flow .pipeline-output .check-answer { padding: 11px 0; }
 .source-card { width: 100%; display: flex; gap: 10px; align-items: center; padding: 12px 10px; border-radius: 6px; background: rgba(13,43,74,.86); border: 1px solid #2e5678; box-shadow: 0 10px 28px #04142a55; animation: float 4.4s ease-in-out infinite; }
 .picture-card { animation-delay: -.9s; }
 .source-icon { display: grid; place-items: center; width: 31px; height: 31px; flex: 0 0 31px; border-radius: 5px; color: var(--lavender); background: #28284d; font-size: 20px; }
@@ -204,7 +212,7 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .export-row b, .export-row small { display: block; }
 .export-row b { font-size: 8px; color: #dceeff; }
 .export-row small { color: #809fba; font-size: 7px; margin-top: 3px; }
-.export-button { color: var(--navy); background: var(--green); border: 0; border-radius: 4px; padding: 7px 11px; font-size: 8px; font-weight: 800; }
+.export-button { display: inline-flex; align-items: center; color: var(--navy); background: var(--green); border: 0; border-radius: 4px; padding: 7px 11px; font-size: 8px; font-weight: 800; text-decoration: none; }
 .export-button span { margin-left: 7px; }
 .handoff-foot { position: absolute; bottom: 5%; left: 18%; color: #95b0c9; font: 8px var(--mono); letter-spacing: .02em; }
 .foot-check { color: var(--green); margin-right: 6px; }
@@ -339,6 +347,15 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
   .floating-note { right: 0; bottom: 3%; transform: scale(.86); transform-origin: right bottom; }
   .evidence-flow { gap: 6px; padding-top: 24px; }
   .source-stack { width: 38%; gap: 7px; }.source-card { padding: 8px 6px; gap: 6px; }
+  .pipeline-flow { gap: 4px; }
+  .pipeline-flow .pipeline-stack { width: auto; flex-basis: 34%; gap: 6px; }
+  .pipeline-flow .pipeline-stage { padding: 6px 5px; gap: 4px; }
+  .pipeline-flow .pipeline-index { width: 18px; height: 18px; flex-basis: 18px; font-size: 6px; }
+  .pipeline-flow .pipeline-stage b { font-size: 7px; }
+  .pipeline-flow .pipeline-stage small { font-size: 6px; }
+  .pipeline-flow .pipeline-merge { flex-basis: 30px; font-size: 5px; }
+  .pipeline-flow .pipeline-output { width: auto; flex-basis: 52%; padding: 8px; }
+  .pipeline-flow .pipeline-output .check-answer { gap: 4px; padding: 8px 0; }
   .source-card b { font-size: 7px; }.source-card small { font-size: 6px; }.source-meta { font-size: 5px; }
   .source-icon { width: 24px; height: 24px; flex-basis: 24px; }.photo-mini { flex-basis: 28px; width: 28px; height: 27px; }
   .checklist-card { width: 59%; padding: 10px; }.check-head { font-size: 6px; }.proof-badge { font-size: 5px; }

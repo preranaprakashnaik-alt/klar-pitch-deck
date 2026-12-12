@@ -9,7 +9,7 @@
   const next = document.getElementById("next");
   const checklistProgress = document.getElementById("checklist-progress");
   const readyCount = document.getElementById("ready-count");
-  const journeyNames = ["The visit", "Capture", "Evidence", "Handoff", "Resolve", "Impact", "Team"];
+  const journeyNames = ["Problem", "Solution", "Pipeline", "Demo", "Test & learn", "Impact", "Team"];
   let activeIndex = 0;
   let countAnimation = 0;
   let countDelay = 0;
@@ -18,7 +18,7 @@
     window.clearTimeout(countDelay);
     cancelAnimationFrame(countAnimation);
     readyCount.textContent = "0";
-    checklistProgress.setAttribute("aria-label", "0 of 20 checklist items ready");
+    checklistProgress.setAttribute("aria-label", "0 of 20 example fields ready");
     checklistProgress.classList.remove("is-counting");
     void checklistProgress.offsetWidth;
 
@@ -32,7 +32,7 @@
         const eased = 1 - Math.pow(1 - progress, 3);
         const value = Math.round(18 * eased);
         readyCount.textContent = String(value);
-        checklistProgress.setAttribute("aria-label", `${value} of 20 checklist items ready`);
+        checklistProgress.setAttribute("aria-label", `${value} of 20 example fields ready`);
         if (progress < 1) countAnimation = requestAnimationFrame(updateCount);
       }
       countAnimation = requestAnimationFrame(updateCount);
