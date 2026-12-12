@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
   <title>Klar — Site visits, installation-ready</title>
-  <link rel="stylesheet" href="deck.css?v=14">
+  <link rel="stylesheet" href="deck.css?v=15">
 </head>
 <body>
   <main class="deck" aria-label="Klar pitch deck">
@@ -90,7 +90,7 @@
                 </marker>
               </defs>
               <path class="gallery-arrow-line gallery-arrow-desktop" d="M166 316 C230 316 278 274 345 272" marker-end="url(#gallery-arrowhead)"/>
-              <path class="gallery-arrow-line gallery-arrow-mobile" d="M290 320 C300 320 305 326 316 328" marker-end="url(#gallery-arrowhead)"/>
+              <path class="gallery-arrow-line gallery-arrow-mobile" d="M260 320 C280 320 295 328 316 328" marker-end="url(#gallery-arrowhead)"/>
             </svg>
             <figure class="workflow-frame capture-frame">
               <img src="assets/workflow-capture.jpeg" alt="Klar visit screen with the Add photos button and camera, microphone, and keyboard controls">
@@ -111,7 +111,7 @@
             <path class="capture-arrow-line capture-arrow-desktop" d="M690 510 C640 510 560 584 520 584" marker-end="url(#capture-arrowhead)"/>
             <path class="capture-arrow-line capture-arrow-desktop" d="M750 648 C690 648 630 584 575 584" marker-end="url(#capture-arrowhead)"/>
             <path class="capture-arrow-line capture-arrow-mobile" d="M250 628 C300 628 355 528 400 528" marker-end="url(#capture-arrowhead)"/>
-            <path class="capture-arrow-line capture-arrow-mobile" d="M500 675 C500 625 535 575 535 528" marker-end="url(#capture-arrowhead)"/>
+            <path class="capture-arrow-line capture-arrow-mobile" d="M500 675 C510 675 520 528 535 528" marker-end="url(#capture-arrowhead)"/>
             <path class="capture-arrow-line capture-arrow-mobile" d="M750 628 C700 628 620 528 600 528" marker-end="url(#capture-arrowhead)"/>
           </svg>
         </div>
@@ -128,13 +128,17 @@
           </ul>
         </div>
         <div class="visual workflow-visual conversation-visual">
-          <figure class="workflow-frame conversation-frame">
-            <img src="assets/workflow-conversation.jpeg" alt="Klar captures a homeowner voice note and extracts the garage roof material and age">
-            <span class="workflow-hotspot hotspot-transcript"></span>
-            <span class="workflow-hotspot hotspot-quote"></span>
-          </figure>
-          <div class="workflow-callout callout-transcript"><span class="callout-arrow">↘</span><span><b>Structured details</b><small>Material, year, and safety flag.</small></span></div>
-          <div class="workflow-callout callout-quote"><span class="callout-arrow">↖</span><span><b>Source stays visible</b><small>Review the homeowner’s original words.</small></span></div>
+          <div class="app-flow-screens">
+            <figure class="app-flow-shot">
+              <img src="assets/workflow-visit-capture.jpeg" alt="Klar capture screen for adding site photos, a transcript, and notes">
+              <figcaption><span>01</span> Capture visit details</figcaption>
+            </figure>
+            <span class="app-flow-transition" aria-hidden="true">→</span>
+            <figure class="app-flow-shot">
+              <img src="assets/workflow-review.png" alt="Klar review screen showing a suggested roof type with its photo evidence">
+              <figcaption><span>02</span> Review suggestion</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 
