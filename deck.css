@@ -244,9 +244,10 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 .klar-time { border-color: #b7d4be; background: #e8f4e9; }
 .klar-time strong { color: #287451; }
 .impact-time-arrow { display: grid; place-items: center; color: #378364; font-size: 22px; line-height: 1; }
-.impact-time-reduction { margin: 12px 0 0; color: #687a70; font-size: 12px; font-weight: 600; line-height: 1.4; text-align: center; }
-.impact-time-reduction strong { color: #287451; font-size: 1.5em; font-weight: 800; }
-.impact-time-note { margin: 4px 0 0; color: #687a70; font-size: 8px; line-height: 1.5; text-align: center; }
+.impact-accuracy-callout { display: flex; justify-content: center; align-items: baseline; gap: 7px; margin-top: 12px; }
+.impact-accuracy-callout span { color: #687a70; font: 8px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.impact-accuracy-callout strong { color: #287451; font-size: 18px; font-weight: 800; letter-spacing: -.04em; }
+.impact-accuracy-note { margin: 4px 0 0; color: #687a70; font-size: 8px; line-height: 1.5; text-align: center; }
 .accuracy-card { width: min(100%, 260px); padding: clamp(12px, 1.5vw, 18px); }
 .accuracy-card figcaption { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; margin-bottom: 10px; }
 .accuracy-card figcaption > span { padding-top: 3px; color: #6b7e73; font: 8px var(--mono); letter-spacing: .04em; }
