@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
   <title>Klar — Site visits, installation-ready</title>
-  <link rel="stylesheet" href="deck.css">
+  <link rel="stylesheet" href="deck.css?v=2">
 </head>
 <body>
   <main class="deck" aria-label="Klar pitch deck">
@@ -25,43 +25,52 @@
     </header>
 
     <div class="slides" id="slides">
-      <section class="slide active cover" id="slide-1" aria-label="Slide 1: Problem and Klar">
+      <section class="slide active" id="slide-1" aria-label="Slide 1: Installer handoff problem">
+        <div class="slide-copy">
+          <p class="eyebrow"><span class="step-no">01</span> THE PROBLEM · SOLAR + HEAT-PUMP VISITS</p>
+          <h2>The homeowner says “tile”; the roof photo disagrees.</h2>
+        </div>
+        <div class="visual problem-visual">
+          <div class="scene-label">HOME VISIT · BEFORE HANDOFF</div>
+          <div class="problem-art">
+            <img src="assets/blueprint-scene.png" alt="Blueprint illustration of a consultant meeting a homeowner at a house">
+            <span class="problem-art-label">VISIT EVIDENCE DOESN’T ALWAYS AGREE</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide cover" id="slide-2" aria-label="Slide 2: Klar solution">
         <div class="cover-copy">
-          <p class="eyebrow"><span class="step-no">01</span> THE PROBLEM · INSTALLER HANDOFF</p>
+          <p class="eyebrow"><span class="step-no">02</span> THE SOLUTION · KLAR</p>
           <h1>Klar.<br><em>Talk. Snap. Done.</em></h1>
-          <p class="lede">After a solar or heat-pump visit, the consultant still has to rebuild the installer’s checklist from photos and conversation. The homeowner says “tile,” but the roof photo suggests otherwise—one missed detail can stall planning or trigger a return trip.</p>
+          <p class="lede">Photos and conversation in → an evidence-backed installer checklist out.</p>
         </div>
         <aside class="cover-access" aria-label="Open the Klar website or app">
           <p class="access-kicker">SCAN TO EXPLORE</p>
           <div class="qr-links">
             <a class="qr-card" href="https://klar-e9ds.onrender.com/" target="_blank" rel="noopener noreferrer">
-              <img src="assets/website-qr.svg" alt="QR code linking to the Klar website">
-              <span class="qr-kind">WEBSITE</span>
+              <img src="assets/website-qr.svg" alt="QR code linking to the Klar website, where the app can be opened">
+              <span class="qr-kind">WEBSITE + APP</span>
               <strong>Discover Klar</strong>
             </a>
-            <a class="qr-card" href="https://klar-e9ds.onrender.com/app" target="_blank" rel="noopener noreferrer">
-              <img src="assets/app-qr.svg" alt="QR code linking to the Klar app">
-              <span class="qr-kind">APP</span>
-              <strong>Open the app</strong>
-            </a>
           </div>
-          <p class="qr-note">Live product · available across networks</p>
+          <p class="qr-note">Open the app from Klar’s website</p>
         </aside>
       </section>
 
-      <section class="slide" id="slide-2" aria-label="Slide 2: Solution">
+      <section class="slide" id="slide-3" aria-label="Slide 3: Capture the visit">
         <div class="slide-copy">
-          <p class="eyebrow"><span class="step-no">02</span> THE SOLUTION IN ONE LINE</p>
-          <h2>Photos + conversation in.<br><em>Checklist with proof out.</em></h2>
-          <p class="lede">Each answer links back to a source. Missing, conflicting, or weak evidence stays visible for a person to resolve before handoff.</p>
+          <p class="eyebrow"><span class="step-no">03</span> CAPTURE THE VISIT</p>
+          <h2>One conversation.<br><em>All the evidence.</em></h2>
+          <p class="lede">Consultants talk naturally, take photos, and keep moving. Klar gathers the visit in the moment—not from memory at the end of the day.</p>
           <ul class="clean-list">
-            <li><span class="list-icon audio">≋</span><span><b>Capture the visit</b><small>Photos, transcripts, voice notes, and typed notes.</small></span></li>
-            <li><span class="list-icon">⌗</span><span><b>Keep evidence attached</b><small>Every filled answer points to a quote or photo.</small></span></li>
-            <li><span class="list-icon phone-icon">▯</span><span><b>Route open questions</b><small>Gaps and conflicts stay visible for human review.</small></span></li>
+            <li><span class="list-icon audio">≋</span><span><b>Voice or typed notes</b><small>Capture answers in the homeowner’s own words.</small></span></li>
+            <li><span class="list-icon">⌗</span><span><b>Photos as you walk</b><small>Roof, meter cabinet, fuse board—sorted into useful evidence.</small></span></li>
+            <li><span class="list-icon phone-icon">▯</span><span><b>Built for the phone</b><small>See what’s still missing before you leave.</small></span></li>
           </ul>
         </div>
         <div class="visual capture-visual">
-          <div class="scene-label">ONE VISIT → INSTALLER-READY HANDOFF</div>
+          <div class="scene-label">THE VISIT, AS IT HAPPENS</div>
           <div class="visit-route">
             <div class="route-node node-one"><span class="node-symbol">⌂</span><b>Homeowner</b><small>Answers in conversation</small></div>
             <span class="route-dash"></span>
@@ -81,9 +90,9 @@
         </div>
       </section>
 
-      <section class="slide" id="slide-3" aria-label="Slide 3: Pipeline architecture">
+      <section class="slide" id="slide-4" aria-label="Slide 4: Pipeline architecture">
         <div class="slide-copy">
-          <p class="eyebrow"><span class="step-no">03</span> PIPELINE ARCHITECTURE</p>
+          <p class="eyebrow"><span class="step-no">04</span> PIPELINE ARCHITECTURE</p>
           <h2>Separate stages.<br><em>Evidence at every step.</em></h2>
           <p class="lede">Not one giant prompt: photo reading and transcript understanding run separately. Code verifies citations and values before the sources are cross-checked and the checklist is filled.</p>
           <div class="proof-key">
@@ -115,9 +124,9 @@
         </div>
       </section>
 
-      <section class="slide" id="slide-4" aria-label="Slide 4: Product demo">
+      <section class="slide" id="slide-5" aria-label="Slide 5: Product demo">
         <div class="slide-copy">
-          <p class="eyebrow"><span class="step-no">04</span> PRODUCT DEMO</p>
+          <p class="eyebrow"><span class="step-no">05</span> PRODUCT DEMO</p>
           <h2>Capture. Review.<br><em>Correct. Update.</em></h2>
           <p class="lede">Walk through one visit: add photos and a transcript, let the checklist fill, resolve a flagged conflict, and watch the corrected answer carry through.</p>
           <ul class="clean-list compact-list">
@@ -149,9 +158,9 @@
         </div>
       </section>
 
-      <section class="slide" id="slide-5" aria-label="Slide 5: Test results and limitations">
+      <section class="slide" id="slide-6" aria-label="Slide 6: Test results and limitations">
         <div class="slide-copy">
-          <p class="eyebrow"><span class="step-no">05</span> TESTS + KNOWN LIMITS</p>
+          <p class="eyebrow"><span class="step-no">06</span> TESTS + KNOWN LIMITS</p>
           <h2>We test hard cases.<br><em>We show the misses.</em></h2>
           <p class="lede">Ten scenario visits scored against expected answers: 291 of 294 checks passed in one run. These are useful tests—not proof from real installer visits.</p>
           <div class="issue-list">
@@ -181,9 +190,9 @@
         </div>
       </section>
 
-      <section class="slide" id="slide-6" aria-label="Slide 6: Impact and next steps">
+      <section class="slide" id="slide-7" aria-label="Slide 7: Impact and next steps">
         <div class="slide-copy">
-          <p class="eyebrow"><span class="step-no">06</span> IMPACT + NEXT STEPS</p>
+          <p class="eyebrow"><span class="step-no">07</span> IMPACT + NEXT STEPS</p>
           <h2>Potential impact.<br><em>Measured in the field.</em></h2>
           <p class="lede">Klar aims to reduce checklist rework and surface planner questions before handoff, freeing time for revenue work. Time saved per visit and fewer return trips are goals—not measured results yet.</p>
           <p class="small-note">Next: run a field pilot and report the baseline, the change, and the sample size.</p>
@@ -197,7 +206,7 @@
         </div>
       </section>
 
-      <section class="slide team-slide" id="slide-7" aria-label="Slide 7: Meet the team">
+      <section class="slide team-slide" id="slide-8" aria-label="Slide 8: Meet the team">
         <div class="team-heading">
           <p class="eyebrow">BUILT FOR THE PEOPLE ON SITE</p>
           <h2>Meet the team<br>building <em>Klar.</em></h2>
@@ -222,7 +231,7 @@
     </div>
 
     <footer class="controls">
-      <div class="slide-count"><span id="current-slide">01</span><i>/</i><span>07</span></div>
+      <div class="slide-count"><span id="current-slide">01</span><i>/</i><span>08</span></div>
       <div class="control-progress"><i id="slide-progress"></i></div>
       <div class="control-buttons">
         <button id="prev" type="button" aria-label="Previous slide" title="Previous slide (←)">←</button>
@@ -231,6 +240,6 @@
       <span class="keyboard-hint">Use ← → keys</span>
     </footer>
   </main>
-  <script src="deck.js"></script>
+  <script src="deck.js?v=2"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
   const next = document.getElementById("next");
   const checklistProgress = document.getElementById("checklist-progress");
   const readyCount = document.getElementById("ready-count");
-  const journeyNames = ["Problem", "Solution", "Pipeline", "Demo", "Test & learn", "Impact", "Team"];
+  const journeyNames = ["Problem", "Solution", "Capture", "Pipeline", "Demo", "Test & learn", "Impact", "Team"];
   let activeIndex = 0;
   let countAnimation = 0;
   let countDelay = 0;
@@ -55,7 +55,7 @@
     journeyLabel.textContent = journeyNames[activeIndex];
     previous.disabled = activeIndex === 0;
     next.disabled = activeIndex === slides.length - 1;
-    if (activeIndex === 3) {
+    if (activeIndex === 4) {
       animateChecklistProgress();
     } else {
       window.clearTimeout(countDelay);
