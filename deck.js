@@ -9,7 +9,7 @@
   const next = document.getElementById("next");
   const checklistProgress = document.getElementById("checklist-progress");
   const readyCount = document.getElementById("ready-count");
-  const journeyNames = ["Problem", "Solution", "Capture", "Pipeline", "Demo", "Test & learn", "Impact", "Team"];
+  const journeyNames = ["Problem", "Solution", "Capture", "Conversation", "Checklist", "Test & learn", "Impact"];
   let activeIndex = 0;
   let countAnimation = 0;
   let countDelay = 0;
