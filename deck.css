@@ -232,19 +232,22 @@ h1 em, h2 em { color: var(--green); font-style: normal; }
 
 /* Impact */
 .impact-visual { display: flex; align-items: center; justify-content: center; }
-.impact-results { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 12px; width: min(100%, 620px); }
+.impact-results { display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 620px); }
 .time-comparison-card, .accuracy-card { min-width: 0; margin: 0; padding: clamp(14px, 1.8vw, 22px); border: 1px solid #cbd8ce; border-radius: 12px; background: linear-gradient(145deg, #fffefa, #f0f3ed 88%); box-shadow: 0 20px 46px rgba(39,61,48,.12); }
-.time-comparison-card { display: flex; flex-direction: column; justify-content: center; }
+.time-comparison-card { display: flex; flex-direction: column; justify-content: center; width: 100%; }
 .impact-kicker { margin: 0 0 14px; color: #6b7e73; font: 8px var(--mono); letter-spacing: .1em; line-height: 1.45; text-transform: uppercase; }
-.time-stat { padding: 11px 12px; border: 1px solid #dce5dc; border-radius: 8px; background: #fffefa; }
+.time-comparison-stats { display: grid; grid-template-columns: minmax(0, 1fr) 24px minmax(0, 1fr); align-items: stretch; gap: 8px; }
+.time-stat { min-width: 0; padding: 11px 12px; border: 1px solid #dce5dc; border-radius: 8px; background: #fffefa; }
 .time-stat > span { display: block; color: #687a70; font: 8px var(--mono); letter-spacing: .04em; }
 .time-stat strong { display: block; margin-top: 4px; color: #203630; font-size: clamp(25px, 2.4vw, 36px); font-weight: 800; letter-spacing: -.07em; line-height: 1.1; white-space: nowrap; }
 .time-stat strong small { margin-left: 4px; color: #687a70; font-size: .45em; font-weight: 600; letter-spacing: 0; }
 .klar-time { border-color: #b7d4be; background: #e8f4e9; }
 .klar-time strong { color: #287451; }
-.impact-time-arrow { display: block; margin: 4px 0; color: #378364; font-size: 18px; line-height: 1; text-align: center; }
-.impact-time-note { margin: 12px 0 0; color: #687a70; font-size: 8px; line-height: 1.5; }
-.accuracy-card { padding: clamp(12px, 1.5vw, 18px); }
+.impact-time-arrow { display: grid; place-items: center; color: #378364; font-size: 22px; line-height: 1; }
+.impact-time-reduction { margin: 12px 0 0; color: #687a70; font-size: 12px; font-weight: 600; line-height: 1.4; text-align: center; }
+.impact-time-reduction strong { color: #287451; font-size: 1.5em; font-weight: 800; }
+.impact-time-note { margin: 4px 0 0; color: #687a70; font-size: 8px; line-height: 1.5; text-align: center; }
+.accuracy-card { width: min(100%, 260px); padding: clamp(12px, 1.5vw, 18px); }
 .accuracy-card figcaption { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; margin-bottom: 10px; }
 .accuracy-card figcaption > span { padding-top: 3px; color: #6b7e73; font: 8px var(--mono); letter-spacing: .04em; }
 .accuracy-card figcaption strong { color: #287451; font-size: 20px; letter-spacing: -.06em; line-height: 1; text-align: right; white-space: nowrap; }
@@ -499,7 +502,7 @@ h1 em, h2 em { color: #378364; }
 .gallery-annotation { position: absolute; z-index: 5; left: 1%; top: 53%; white-space: nowrap; }
 .gallery-annotation::before, .capture-control-callout::before { content: ""; width: 6px; height: 6px; flex: 0 0 6px; border-radius: 50%; background: #378364; box-shadow: 0 0 0 3px rgba(55,131,100,.12); }
 .gallery-arrow { position: absolute; z-index: 4; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
-.gallery-arrow-line, .capture-arrow-line { fill: none; stroke: #378364; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.gallery-arrow-line, .capture-arrow-line { fill: none; stroke: #378364; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
 .gallery-arrow-mobile { display: none; }
 .capture-control-callouts { position: absolute; z-index: 5; inset: 0; pointer-events: none; }
 .capture-control-callout { position: absolute; z-index: 5; }
@@ -540,7 +543,7 @@ h1 em, h2 em { color: #378364; }
 
 @media (max-width: 760px) {
   .impact-visual { min-height: 0; flex: 0 0 auto; align-items: stretch; }
-  .impact-results { grid-template-columns: 1fr; gap: 10px; }
+  .impact-results { gap: 10px; }
   .time-comparison-card, .accuracy-card { padding: 14px; }
   .conversation-scene { min-height: 340px; flex: 0 0 340px; }
   .conversation-people { height: 90%; }
