@@ -551,9 +551,9 @@ h1 em, h2 em { color: #378364; }
 .workflow-progress-inline > span b { color: #293e36; font-size: 10px; }
 .workflow-progress-inline > span small { margin-top: 3px; color: #71847a; font-size: 9px; }
 .app-flow-visual { display: grid; place-items: center; }
-.app-flow-screens { display: grid; grid-template-columns: minmax(0, 230px) 24px minmax(0, 230px); gap: 8px; align-items: center; justify-content: center; width: 100%; min-width: 0; }
+.app-flow-screens { display: grid; grid-template-columns: minmax(0, 300px) 20px minmax(0, 300px); gap: 6px; align-items: center; justify-content: center; width: 100%; min-width: 0; }
 .app-flow-shot { min-width: 0; margin: 0; padding: 5px 5px 9px; border: 1px solid #d6dfd6; border-radius: 12px; background: #fffefa; box-shadow: 0 18px 38px rgba(39,61,48,.15); text-align: center; }
-.app-flow-shot img { display: block; width: 100%; height: min(440px, 58vh); object-fit: contain; border-radius: 6px; background: #f5f2e9; }
+.app-flow-shot img { display: block; width: 100%; height: auto; max-height: min(520px, 60vh); object-fit: contain; border-radius: 6px; background: #f5f2e9; }
 .app-flow-shot figcaption { display: flex; justify-content: center; align-items: center; gap: 5px; margin-top: 8px; color: #6b7e73; font: 8px var(--mono); letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
 .app-flow-shot figcaption span { color: #378364; }
 .app-flow-transition { display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid #cbd8ce; border-radius: 50%; background: #fffefa; color: #378364; font-size: 14px; }
@@ -572,7 +572,7 @@ h1 em, h2 em { color: #378364; }
   .app-flow-visual { display: grid; grid-template-columns: 1fr; }
   .app-flow-screens { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) 18px minmax(0, 1fr); gap: 5px; }
   .app-flow-shot { padding: 4px 4px 7px; }
-  .app-flow-shot img { height: min(360px, 42vh); }
+  .app-flow-shot img { height: auto; max-height: none; }
   .app-flow-shot figcaption { gap: 3px; margin-top: 6px; font-size: 7px; letter-spacing: 0; }
   .app-flow-transition { width: 18px; height: 18px; font-size: 11px; }
   .capture-visual { display: flex; flex-direction: column; gap: 8px; min-height: 0; }
