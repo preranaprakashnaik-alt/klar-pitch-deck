@@ -530,6 +530,7 @@ h1 em, h2 em { color: #378364; }
 .workflow-list li { align-items: flex-start; }
 .workflow-list .list-icon { font: 9px var(--mono); }
 .workflow-visual { min-height: min(570px, 65vh); overflow: visible; }
+.gallery-annotation { position: absolute; z-index: 3; left: 1%; top: 53%; display: flex; align-items: center; gap: 7px; color: #293e36; font-size: 11px; font-weight: 700; }
 .workflow-frame { position: absolute; z-index: 1; top: 50%; left: 50%; width: min(360px, 40%); height: min(570px, 63vh); margin: 0; overflow: hidden; transform: translate(-50%, -50%); border: 6px solid #fffefa; border-radius: 18px; background: #0b2747; box-shadow: 0 22px 48px rgba(39,61,48,.2); }
 .workflow-frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .capture-frame img { object-position: center bottom; }
