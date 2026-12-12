@@ -7,37 +7,8 @@
   const journeyLabel = document.getElementById("journey-label");
   const previous = document.getElementById("prev");
   const next = document.getElementById("next");
-  const checklistProgress = document.getElementById("checklist-progress");
-  const readyCount = document.getElementById("ready-count");
-  const journeyNames = ["Problem", "Solution", "Capture", "Conversation", "Checklist", "Test & learn", "Impact"];
+  const journeyNames = ["Problem", "Solution", "Capture", "Conversation", "Test & learn", "Impact"];
   let activeIndex = 0;
-  let countAnimation = 0;
-  let countDelay = 0;
-
-  function animateChecklistProgress() {
-    window.clearTimeout(countDelay);
-    cancelAnimationFrame(countAnimation);
-    readyCount.textContent = "0";
-    checklistProgress.setAttribute("aria-label", "0 of 20 example fields ready");
-    checklistProgress.classList.remove("is-counting");
-    void checklistProgress.offsetWidth;
-
-    countDelay = window.setTimeout(() => {
-      checklistProgress.classList.add("is-counting");
-      const duration = 1600;
-      let startedAt;
-      function updateCount(timestamp) {
-        if (startedAt === undefined) startedAt = timestamp;
-        const progress = Math.min((timestamp - startedAt) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3);
-        const value = Math.round(18 * eased);
-        readyCount.textContent = String(value);
-        checklistProgress.setAttribute("aria-label", `${value} of 20 example fields ready`);
-        if (progress < 1) countAnimation = requestAnimationFrame(updateCount);
-      }
-      countAnimation = requestAnimationFrame(updateCount);
-    }, 500);
-  }
 
   function showSlide(index, updateHash) {
     activeIndex = Math.max(0, Math.min(slides.length - 1, index));
@@ -55,12 +26,6 @@
     journeyLabel.textContent = journeyNames[activeIndex];
     previous.disabled = activeIndex === 0;
     next.disabled = activeIndex === slides.length - 1;
-    if (activeIndex === 4) {
-      animateChecklistProgress();
-    } else {
-      window.clearTimeout(countDelay);
-      cancelAnimationFrame(countAnimation);
-    }
     if (updateHash) history.replaceState(null, "", `#slide-${activeIndex + 1}`);
   }
 
